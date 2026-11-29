@@ -1,0 +1,9 @@
+scenario,metric,n_seed,cbam_minus_baseline,p_value
+kaggle,test_old_eer,3,-0.0325,0.2579
+kaggle,test_cv_en_eer,3,-0.0183,0.7981
+kaggle,test_all_eer,3,-0.0132,0.2986
+kaggle,test_cv_en_real_ok,3,-0.0319,0.4283
+kaggle_en,test_old_eer,3,0.0161,0.0925
+kaggle_en,test_cv_en_eer,3,-0.004,0.6035
+kaggle_en,test_all_eer,3,0.0027,0.204
+kaggle_en,test_cv_en_real_ok,3,0.0112,0.6469

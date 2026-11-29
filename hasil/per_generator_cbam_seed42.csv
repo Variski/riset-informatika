@@ -1,0 +1,16 @@
+test,generator,n,kaggle,kaggle_en
+test_cv_en,cv_en_edge-au-in,33,0.9394,1.0
+test_cv_en,cv_en_edge-gb,40,0.825,1.0
+test_cv_en,cv_en_edge-us,43,0.8605,1.0
+test_cv_en,cv_en_gtts,47,0.8723,1.0
+test_cv_en,cv_en_mms,46,0.587,1.0
+test_cv_en,cv_en_real,209,0.0431,0.9091
+test_old,FlashSpeech,14,1.0,0.9286
+test_old,NaturalSpeech3,6,0.6667,0.6667
+test_old,OpenAI,84,1.0,1.0
+test_old,PromptTTS2,4,1.0,0.75
+test_old,VALLE,18,0.9444,0.8889
+test_old,VoiceBox,14,1.0,0.9286
+test_old,real_samples,282,0.7766,0.7801
+test_old,seedtts_files,86,0.9884,0.6395
+test_old,xTTS,150,0.9467,0.9067
