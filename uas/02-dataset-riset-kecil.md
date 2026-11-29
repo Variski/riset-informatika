@@ -1,6 +1,6 @@
 # Dataset yang Telah Digunakan untuk Riset Kecil
 
-Dokumen ini menjelaskan data yang **benar-benar dipakai** dalam 12 kali pelatihan dan pengujian. Rencana awalnya ada di [`UTS/02-dataset-rencana-riset-kecil.md`](../UTS/02-dataset-rencana-riset-kecil.md).
+Dokumen ini menjelaskan data yang **benar-benar dipakai** dalam 12 kali pelatihan dan pengujian. Rencana awalnya ada di [`uts/02-dataset-rencana-riset-kecil.md`](../uts/02-dataset-rencana-riset-kecil.md).
 
 ## 1. Berkas di Repo
 

@@ -158,6 +158,6 @@ Suara asli Common Voice yang dikenali: **5,9% → 88,0%** (*baseline*, *p* = 0,0
 # Terima kasih
 
 Kode, data, dan hasil:
-repo GitHub ini (folder `kode/`, `data/`, `hasil/`)
+repo GitHub riset-informatika (folder `kode/`, `data/`, `hasil/`)
 
 <p class="kecil">Daftar pustaka: REFERENSI.md</p>

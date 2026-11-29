@@ -1,6 +1,6 @@
 # Dataset Rencana Riset Kecil
 
-Dokumen ini berisi **rencana** data yang akan dipakai. Data yang benar-benar terpakai setelah penyaringan ada di [`UAS/02-dataset-riset-kecil.md`](../UAS/02-dataset-riset-kecil.md).
+Dokumen ini berisi **rencana** data yang akan dipakai. Data yang benar-benar terpakai setelah penyaringan ada di [`uas/02-dataset-riset-kecil.md`](../uas/02-dataset-riset-kecil.md).
 
 ## 1. Sumber Data
 

@@ -4,7 +4,7 @@
 
 **Peneliti:** Deva Helal Eka Variski (23081010313), Informatika, Fakultas Ilmu Komputer, UPN "Veteran" Jawa Timur
 
-> Catatan: riset kecil ini memakai topik skripsi penulis. Proposal ini berisi **rencana**, bukan hasil. Hasil eksperimen ada di folder [`UAS/`](../UAS/).
+> Catatan: riset kecil ini memakai topik skripsi penulis. Proposal ini berisi **rencana**, bukan hasil. Hasil eksperimen ada di folder [`uas/`](../uas/).
 
 ---
 

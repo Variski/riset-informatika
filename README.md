@@ -35,19 +35,19 @@ Temuan utama (rata-rata 3 *seed*):
 
 | No | Tugas | Berkas |
 |---|---|---|
-| 1 | Proposal Penelitian | [UTS/01-proposal-penelitian.md](UTS/01-proposal-penelitian.md) |
-| 2 | Dataset Rencana Riset Kecil | [UTS/02-dataset-rencana-riset-kecil.md](UTS/02-dataset-rencana-riset-kecil.md) |
-| 3 | Research Gap | [UTS/03-research-gap.md](UTS/03-research-gap.md) |
-| 4 | Research Mind Map | [UTS/04-research-mind-map.md](UTS/04-research-mind-map.md) ([PNG](gambar/mind_map.png)) |
-| 5 | Rencana Evaluation Metric | [UTS/05-rencana-evaluation-metric.md](UTS/05-rencana-evaluation-metric.md) |
+| 1 | Proposal Penelitian | [uts/01-proposal-penelitian.md](uts/01-proposal-penelitian.md) |
+| 2 | Dataset Rencana Riset Kecil | [uts/02-dataset-rencana-riset-kecil.md](uts/02-dataset-rencana-riset-kecil.md) |
+| 3 | Research Gap | [uts/03-research-gap.md](uts/03-research-gap.md) |
+| 4 | Research Mind Map | [uts/04-research-mind-map.md](uts/04-research-mind-map.md) ([PNG](gambar/mind_map.png)) |
+| 5 | Rencana Evaluation Metric | [uts/05-rencana-evaluation-metric.md](uts/05-rencana-evaluation-metric.md) |
 
 ### Tugas UAS
 
 | No | Tugas | Berkas |
 |---|---|---|
-| 1 | Draft Paper Publikasi | [UAS/01-draft-paper.md](UAS/01-draft-paper.md) |
-| 2 | Dataset yang telah digunakan | [UAS/02-dataset-riset-kecil.md](UAS/02-dataset-riset-kecil.md) + [data/](data/) |
-| 3 | Slide Presentasi | [UAS/slide-presentasi.pdf](UAS/slide-presentasi.pdf) (sumber: [03-slide-presentasi.md](UAS/03-slide-presentasi.md), format [Marp](https://marp.app)) |
+| 1 | Draft Paper Publikasi | [uas/01-draft-paper.md](uas/01-draft-paper.md) |
+| 2 | Dataset yang telah digunakan | [uas/02-dataset-riset-kecil.md](uas/02-dataset-riset-kecil.md) + [data/](data/) |
+| 3 | Slide Presentasi | [uas/slide-presentasi.pdf](uas/slide-presentasi.pdf) (sumber: [03-slide-presentasi.md](uas/03-slide-presentasi.md), format [Marp](https://marp.app)) |
 
 ### Folder Pendukung
 
